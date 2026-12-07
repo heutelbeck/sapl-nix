@@ -1,17 +1,17 @@
 {
-  "version": "4.2.0-SNAPSHOT",
+  "version": "5.0.0-SNAPSHOT",
   "node": {
     "tag": "snapshot-node",
     "hashes": {
-      "linux-amd64": "sha256-S7Ksw6w090/85lf6DLrUdb3OCr4s+w3XV2qc1nHBFSQ=",
-      "linux-arm64": "sha256-T0S++cm72q1YPJLyuR0cWndzJhSf1LohAhvGI3gJOY8="
+      "linux-amd64": "sha256-UwIpSWAx0NDJVlZ5UOQWv//+6Yrqu3w3UnBZIHYm4Qc=",
+      "linux-arm64": "sha256-JzpublWWZjhuoZiGWzi1z0wrVD7LXTkTGKIk4LUb0Lk="
     }
   },
   "languageServer": {
     "tag": "snapshot",
     "hashes": {
-      "linux-amd64": "sha256-7VR+fduoNHX+lJgBt8YVtrZ/b1ZHstS1kta7ScEAEMc=",
-      "linux-arm64": "sha256-JFw2FzHv7UHAbOOWEvucvpxJ3OITeiREqvdXVCUbOUA="
+      "linux-amd64": "sha256-5K9g07qzNUPqCN8iRM0OcivbHyRrqBA0OapaV9V7vDE=",
+      "linux-arm64": "sha256-1x0j0RniE9xDReLMO7I0Ol9JB88X5KwK3VnSHdPnG6o="
     }
   }
 }
