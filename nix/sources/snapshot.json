@@ -3,15 +3,15 @@
   "node": {
     "tag": "snapshot-node",
     "hashes": {
-      "linux-amd64": "sha256-jcjt4cGlVEmzc1LZfiz0UAA0d6NrOL7GH1j9rWzkef4=",
-      "linux-arm64": "sha256-VXjMtoTRwMAeZdYpuHTsVhNl3aOzuG/C5kGl06XMeEY="
+      "linux-amd64": "sha256-lqw1yPTOsEHSwrG1prnrRjNj4jdoOtFCPG1wvv3SHC0=",
+      "linux-arm64": "sha256-CtsQxaXx073Xz2UgN0J21eyxAYY6jZHL5IwQp1ib2wI="
     }
   },
   "languageServer": {
     "tag": "snapshot",
     "hashes": {
-      "linux-amd64": "sha256-EM4c0ivKSd8r5bKLMvQGWP3Le1JRrHsvm0/2UMLWz1s=",
-      "linux-arm64": "sha256-l4lawlpkdC22X9VFoHz3BbaA8TxPKZyYvmzw7XhV2NI="
+      "linux-amd64": "sha256-GuDHxZtoesWMPZmrJGB6f1XOHnAnPqBDDChV80YRiQ0=",
+      "linux-arm64": "sha256-8m5aifccbN9cRvGNFgUhD0iXR/kdyaVVv761hXLQwAs="
     }
   }
 }
